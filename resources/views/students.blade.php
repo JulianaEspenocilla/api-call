@@ -41,8 +41,6 @@
                         @empty
                             <tr>
                                 <td colspan="5" class="text-center py-5 text-muted">
-                                    <p class="mb-0 fs-5">📭 Walang laman ang database.</p>
-                                    <p class="small text-muted">Subukan mong mag-POST (mag-add) gamit ang Thunder Client tapos i-refresh ito!</p>
                                 </td>
                             </tr>
                         @endforelse
